@@ -1,0 +1,32 @@
+{
+    "modality": "CT",
+    "description": "IQ-OTH/NCCD Lung Cancer CT Dataset",
+    "classes": [
+        "benign",
+        "malignant",
+        "normal"
+    ],
+    "num_classes": 3,
+    "target_size": [
+        224,
+        224
+    ],
+    "splits": {
+        "train": {
+            "benign": 0,
+            "malignant": 0,
+            "normal": 0
+        },
+        "val": {
+            "benign": 0,
+            "malignant": 0,
+            "normal": 0
+        },
+        "test": {
+            "benign": 0,
+            "malignant": 0,
+            "normal": 0
+        }
+    },
+    "total_processed": 0
+}

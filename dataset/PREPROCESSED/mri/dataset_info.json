@@ -1,0 +1,36 @@
+{
+    "modality": "MRI",
+    "description": "Brain Tumor MRI Classification Dataset",
+    "classes": [
+        "glioma",
+        "meningioma",
+        "notumor",
+        "pituitary"
+    ],
+    "num_classes": 4,
+    "target_size": [
+        224,
+        224
+    ],
+    "splits": {
+        "train": {
+            "glioma": 0,
+            "meningioma": 158,
+            "notumor": 0,
+            "pituitary": 0
+        },
+        "val": {
+            "glioma": 0,
+            "meningioma": 27,
+            "notumor": 0,
+            "pituitary": 0
+        },
+        "test": {
+            "glioma": 0,
+            "meningioma": 0,
+            "notumor": 0,
+            "pituitary": 0
+        }
+    },
+    "total_processed": 185
+}
